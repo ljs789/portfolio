@@ -8,6 +8,114 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
-    
+    <!-- 헤더: 로고 + 메뉴 + 다크모드 버튼 + 햄버거 버튼 -->
+    <header class="header">
+        <a href="#hero" class="logo">JS</a>
+        <nav class="nav">
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-buttons">
+            <button class="theme-toggle" type="button" aria-label="다크 모드 전환">🌙</button>
+            <button class="hamburger" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero: 인사말 + CTA 버튼 -->
+        <section id="hero" class="hero">
+            <p class="hero-greeting">Hello!</p>
+            <h1 class="hero-title">
+                안녕하세요, <span class="typing" data-text="이재성입니다."></span><span class="cursor">|</span>
+            </h1>
+            <p class="hero-desc">지질과학을 전공하고 코드로 문제를 푸는 법을 배우고 있는 비전공 개발자입니다.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">프로젝트 보기</a>
+                <a href="#contact" class="btn btn-outline">연락하기</a>
+            </div>
+        </section>
+
+        <!-- About: 자기소개 + 프로필 이미지 -->
+        <section id="about" class="about">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <img src="images/profile.svg" alt="이재성의 이니셜 JS가 적힌 프로필 이미지" class="profile-img">
+                <div class="about-text">
+                    <p>
+                        경상국립대학교 지질과학과를 졸업하고, 지금은 경남이노베이션아카데미에서
+                        코디세이 AI 올인원 과정을 들으며 개발을 공부하고 있습니다.
+                    </p>
+                    <p>
+                        울산대학교 저탄소그린에너지 마이크로디그리(CCUS 트랙)를 수료했고,
+                        과정 중 기업탐방 네트워킹 경진대회에서 최우수상을 받았습니다.
+                    </p>
+                    <p>
+                        주식 투자에 관심이 많아, 팀 프로젝트에서는 초보 투자자를 위한
+                        단계별 투자 교육 앱 '팔랑튀어'를 기획했습니다.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills: 기술 스택 목록 -->
+        <section id="skills" class="skills">
+            <h2 class="section-title">Skills</h2>
+            <ul class="skill-list">
+                <li class="skill-item">HTML</li>
+                <li class="skill-item">CSS</li>
+                <li class="skill-item">JavaScript</li>
+                <li class="skill-item">Python</li>
+                <li class="skill-item">Git / GitHub</li>
+                <li class="skill-item">Docker</li>
+            </ul>
+        </section>
+
+        <!-- Projects: GitHub API로 카드를 채우는 곳 -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="filter-buttons" aria-label="언어별 필터"></div>
+            <div class="project-list" aria-live="polite"></div>
+        </section>
+
+        <!-- Contact: 문의 폼 -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Contact</h2>
+            <form class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">이름</label>
+                    <input type="text" id="name" name="name" placeholder="홍길동">
+                    <p class="error-msg"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com">
+                    <p class="error-msg"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">메시지</label>
+                    <textarea id="message" name="message" rows="5" placeholder="하고 싶은 말을 적어 주세요."></textarea>
+                    <p class="error-msg"></p>
+                </div>
+
+                <button type="submit" class="btn">보내기</button>
+                <p class="success-msg" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer: 저작권 + 소셜 링크 -->
+    <footer class="footer">
+        <p>&copy; 2026 이재성</p>
+        <a href="https://github.com/ljs789" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+
+    <!-- 스크롤 탑 버튼 -->
+    <button class="scroll-top" type="button" aria-label="맨 위로 이동">↑</button>
 </body>
 </html>

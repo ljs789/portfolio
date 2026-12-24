@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-label="이니셜 JS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <circle cx="180" cy="180" r="180" fill="url(#bg)"/>
+  <text x="180" y="180" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="140" font-weight="700" fill="#ffffff">JS</text>
+</svg>
