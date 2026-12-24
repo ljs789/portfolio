@@ -58,6 +58,8 @@ scrollTopBtn.addEventListener('click', () => {
 
 // =========================================
 // e. 다크 모드 (상태 → 렌더링)
+//    테마 반영 방식은 <html data-theme="..."> 속성 하나로 통일한다. (클래스 토글은 쓰지 않음)
+//    CSS의 [data-theme="dark"] 변수 묶음이 이 속성 하나에만 반응한다.
 //    저장된 값이 없으면 시스템 설정(prefers-color-scheme)을 따른다
 // =========================================
 const getInitialTheme = () => {
@@ -272,6 +274,9 @@ const fetchRepos = async () => {
 };
 
 // 다시 시도 버튼: 나중에 생기는 버튼이라 부모에 이벤트를 단다 (이벤트 위임)
+// 중복 등록 방지: 이 리스너는 파일이 처음 실행될 때 "딱 한 번"만 등록된다.
+// renderProjects()가 innerHTML로 버튼을 몇 번 다시 그려도 버튼마다 리스너를 새로 달지 않으므로
+// 같은 클릭에 fetchRepos가 여러 번 실행되는 일이 없다.
 projectList.addEventListener('click', (event) => {
     if (event.target.classList.contains('retry-btn')) {
         fetchRepos();
