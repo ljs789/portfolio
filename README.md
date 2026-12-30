@@ -105,6 +105,12 @@ portfolio/
 | 그 밖의 실패 응답 (`!response.ok`) | `error` | 에러 문구 + 오류 코드 + 다시 시도 |
 | 네트워크 끊김 등 예외 (`catch`) | `error` | 에러 문구 + 다시 시도 |
 
+#### 상태별 화면
+
+| 로딩 | 성공 | 실패 |
+| --- | --- | --- |
+| ![로딩 상태: 스피너와 로딩 중 문구](images/state-loading.png) | ![성공 상태: 프로젝트 카드 목록](images/state-success.png) | ![실패 상태: 에러 문구와 다시 시도 버튼](images/state-error.png) |
+
 ### 데이터 변환 단계 (map / filter)
 
 1. `await response.json()`: GitHub가 보낸 JSON 글자를 저장소 객체 배열로 바꾼다
